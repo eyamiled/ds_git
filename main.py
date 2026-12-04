@@ -40,3 +40,5 @@ while True:
 
     else:
         print("Invalid choice.")
+ switch -c partner-pair-contribution
+       switch -c partner-pair-contribution
